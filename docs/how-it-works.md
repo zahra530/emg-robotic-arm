@@ -1,6 +1,6 @@
 # How it works, in plain English
 
-The short version you can say out loud: *two sensors on the forearm pick up the electrical activity of the muscles that close and open the hand; the code smooths those signals, decides which movement is being attempted, and moves five servos to match.*
+The short version: *two sensors on the forearm pick up the electrical activity of the muscles that close and open the hand; the code smooths those signals, decides which movement is being attempted, and moves five servos to match.*
 
 ## Why the signal needs work first
 
