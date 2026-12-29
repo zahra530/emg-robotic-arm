@@ -1,0 +1,2 @@
+numpy>=1.24
+# spidev is only needed to talk to a real MCP3008: pip install spidev
